@@ -1,0 +1,19 @@
+{
+  "name": "zero-checkers",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm --workspace @zero-checkers/client run dev",
+    "build": "npm --workspace @zero-checkers/engine run build && npm --workspace @zero-checkers/client run build",
+    "preview": "npm --workspace @zero-checkers/client run preview",
+    "typecheck": "tsc -p packages/engine/tsconfig.json && tsc -p packages/client/tsconfig.json"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.63.0",
+    "typescript": "^5.6.0"
+  }
+}

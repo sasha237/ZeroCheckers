@@ -1,0 +1,6 @@
+node_modules/
+packages/*/dist/
+.playwright/
+playwright-report/
+test-results/
+*.log
