@@ -111,12 +111,5 @@ npm run build
 
 Gameplay should additionally be checked in a browser for both languages, including deployment, diagonal movement, jumping, capture chains, surrounding, passing, victory conditions, and mobile layout.
 
-## Source materials
-
-- `Guerrilla Checkers Handout.pdf` — original core rules and strategic themes.
-- `guerrilla-checkers.html` — archived game webpage.
-- `GC image terroristf89c.png` and `Guerrilla-Checkers-website228e.jpg` — original interface references.
-- `ECCO Facilitator Worksheets.pdf` — facilitated-play worksheet.
-- `guerrilla-checkers-rules.md` — restored rules, including clearly identified table rulings.
 
 Original game materials are from Global ECCO / Naval Postgraduate School. Zero Checkers applies a Corporation-versus-Hackers presentation and a new software implementation to the restored mechanics.
